@@ -1,0 +1,730 @@
+{
+  "profile": {
+    "name": "Saiful Islam Nayem",
+    "shortName": "Saiful Nayem",
+    "role": "Founder, Edu Assists & Data Scientist",
+    "company": "Edu Assists",
+    "companyUrl": "https://eduassists.com",
+    "email": "reaz.edu.assists@gmail.com",
+    "locations": "London, UK · Dhaka, Bangladesh",
+    "headline": "Building data-driven advising for global students.",
+    "bio": "I founded Edu Assists to help students navigate academic programs and career decisions using applied machine learning instead of guesswork. I hold an MSc in Advanced Data Science from London South Bank University (completing 11 individual research projects) and a BSc in Computer Science & Engineering from National University, Bangladesh, with a final year thesis in mathematics.",
+    "portraitUrl": "/src/assets/images/hero_founder_portrait_1798005671043.jpg",
+    "availability": "Open to EdTech partnerships, research collaborations, and advisory talks.",
+    "stats": [
+      {
+        "value": "11",
+        "label": "LSBU MSc Projects",
+        "context": "Individual applied data science projects delivered across NLP, ML, and statistical modeling."
+      },
+      {
+        "value": "01",
+        "label": "Mathematics Thesis",
+        "context": "BSc CSE final year research project grounded in optimization and applied mathematics."
+      },
+      {
+        "value": "100%",
+        "label": "Evidence-Led Advising",
+        "context": "Edu Assists pairs structured student profiles with transparent program-fit weighting."
+      },
+      {
+        "value": "2",
+        "label": "Operating Hubs",
+        "context": "Working between London academic networks and South Asian student communities in Dhaka."
+      }
+    ],
+    "experience": [
+      {
+        "id": "exp-1",
+        "role": "Founder & Lead Product Architect",
+        "organization": "Edu Assists",
+        "location": "London, UK & Remote",
+        "period": "2024 — Present",
+        "summary": "Leading product strategy, student advising workflows, and machine learning matching models at eduassists.com.",
+        "highlights": [
+          "Designed the multi-factor program-fit scoring framework mapping academic history, English proficiency, budget bands, and career goals to university pathways.",
+          "Built structured advising pipelines replacing fragmented manual spreadsheet reviews with clear, auditable shortlists.",
+          "Established mentorship guidance for international applicants preparing postgraduate statements and quantitative degree transitions."
+        ],
+        "tags": [
+          "EdTech",
+          "Machine Learning",
+          "Product Strategy",
+          "Student Advising"
+        ]
+      },
+      {
+        "id": "exp-2",
+        "role": "Postgraduate Data Science Researcher",
+        "organization": "London South Bank University (LSBU)",
+        "location": "London, UK",
+        "period": "2023 — 2024",
+        "summary": "Completed 11 individual projects spanning supervised learning, deep neural networks, time-series forecasting, big data engineering, and explainable AI.",
+        "highlights": [
+          "Engineered end-to-end Python pipelines with feature engineering, cross-validation, hyperparameter tuning, and error calibration.",
+          "Delivered reproducible analytical reports combining statistical hypothesis testing with executive-ready visual storytelling.",
+          "Applied interpretable modeling (SHAP, feature attribution) to education, healthcare, finance, and urban analytics datasets."
+        ],
+        "tags": [
+          "Python",
+          "PyTorch",
+          "Scikit-Learn",
+          "Statistics",
+          "NLP"
+        ]
+      },
+      {
+        "id": "exp-3",
+        "role": "Undergraduate Researcher & Peer Mentor",
+        "organization": "National University, Bangladesh (CSE)",
+        "location": "Dhaka, Bangladesh",
+        "period": "2018 — 2022",
+        "summary": "Completed BSc in Computer Science & Engineering with a final year research project in applied mathematics and algorithmic optimization.",
+        "highlights": [
+          "Formulated and evaluated numerical optimization approaches in the final year mathematics research project.",
+          "Assisted junior cohorts with discrete mathematics, linear algebra, probability, and programming fundamentals."
+        ],
+        "tags": [
+          "Mathematics",
+          "Algorithms",
+          "C++",
+          "Numerical Methods"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "degree": "MSc in Advanced Data Science",
+        "institution": "London South Bank University (LSBU)",
+        "location": "London, United Kingdom",
+        "period": "Completed",
+        "thesisTitle": "11 Individual Applied Projects across ML, Deep Learning, NLP & Big Data Analytics",
+        "highlights": [
+          "Machine Learning & Predictive Modelling",
+          "Natural Language Processing & Transformer Architectures",
+          "Statistical Inference, Bayesian Methods & Time-Series Analysis",
+          "Big Data Engineering, Cloud Pipelines & Visual Analytics"
+        ]
+      },
+      {
+        "id": "edu-2",
+        "degree": "BSc in Computer Science & Engineering",
+        "institution": "National University (NU)",
+        "location": "Bangladesh",
+        "period": "Completed",
+        "thesisTitle": "Final Year Research Project in Applied Mathematics",
+        "highlights": [
+          "Linear Algebra, Differential Equations & Numerical Optimization",
+          "Data Structures, Algorithms & Database Systems",
+          "Discrete Mathematics & Computational Theory"
+        ]
+      }
+    ],
+    "skillGroups": [
+      {
+        "id": "sk-1",
+        "domain": "Data Science & ML",
+        "focusNote": "Production modeling, evaluation rigor, and transparent feature attribution.",
+        "skills": [
+          "Python",
+          "Scikit-Learn",
+          "PyTorch",
+          "XGBoost & LightGBM",
+          "NLP & Embeddings",
+          "SHAP Explainability",
+          "Time-Series Forecasting",
+          "Recommendation Systems"
+        ]
+      },
+      {
+        "id": "sk-2",
+        "domain": "Full-Stack & Systems",
+        "focusNote": "End-to-end delivery from API architecture to responsive interfaces.",
+        "skills": [
+          "TypeScript & React",
+          "Next.js & Node.js",
+          "Express REST APIs",
+          "MongoDB & Mongoose",
+          "Tailwind CSS",
+          "Authentication & Security",
+          "Git & CI Workflows",
+          "SQL & Data Warehousing"
+        ]
+      },
+      {
+        "id": "sk-3",
+        "domain": "Mathematics & Research",
+        "focusNote": "Analytical rigor rooted in BSc Mathematics research and MSc statistics.",
+        "skills": [
+          "Linear Algebra",
+          "Probability & Bayes",
+          "Optimization Theory",
+          "Statistical Inference",
+          "Experimental Design",
+          "Numerical Analysis",
+          "A/B Hypothesis Testing",
+          "Technical Writing"
+        ]
+      },
+      {
+        "id": "sk-4",
+        "domain": "Product & Venture",
+        "focusNote": "Translating quantitative models into trustworthy student experiences.",
+        "skills": [
+          "Edu Assists Strategy",
+          "Student Advising UX",
+          "Curriculum Mapping",
+          "Admissions Analytics",
+          "Partnership Building",
+          "Public Speaking",
+          "Mentorship Programs",
+          "Roadmap Execution"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "title": "MSc Advanced Data Science Research Portfolio (11 Projects)",
+        "issuer": "London South Bank University",
+        "year": "2024"
+      },
+      {
+        "title": "BSc CSE Final Year Project in Applied Mathematics",
+        "issuer": "National University, Bangladesh",
+        "year": "2022"
+      },
+      {
+        "title": "Founder & Principal Advisor",
+        "issuer": "Edu Assists (eduassists.com)",
+        "year": "Present"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-edu-assists",
+      "slug": "edu-assists-platform",
+      "indexLabel": "Flagship",
+      "title": "Edu Assists — Academic & Career Matching Platform",
+      "subtitle": "ML-assisted student advising connecting academic profiles to best-fit university programs and career paths.",
+      "category": "Edu Assists",
+      "year": "2025",
+      "institution": "Edu Assists · eduassists.com",
+      "featured": true,
+      "summary": "A dynamic advising platform combining structured student intake, weighted machine-learning ranking, and counselor-ready recommendations for global university applicants.",
+      "problem": "Prospective international students often receive generic program lists driven by guesswork rather than rigorous fit across academic background, language readiness, budget, and post-graduation career alignment.",
+      "methodology": "Developed a hybrid matching pipeline that normalizes GPA equivalencies, subject prerequisites, English scores, and career-cluster preferences into a transparent weighted scoring model paired with human counselor validation.",
+      "outcome": "Reduced manual shortlisting overhead while giving students clear, explainable reasons why each program appears in their top matches.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "Python ML",
+        "MongoDB"
+      ],
+      "metricLabel": "Matching Factors",
+      "metricValue": "6 Core Dimensions",
+      "externalUrl": "https://eduassists.com",
+      "imageUrl": "/src/assets/images/gallery_edu_workspace_1798005666108.jpg"
+    },
+    {
+      "id": "proj-lsbu-01",
+      "slug": "lsbu-01-student-outcome-prediction",
+      "indexLabel": "LSBU 01",
+      "title": "Higher-Education Progression & Retention Classifier",
+      "subtitle": "Predicting student progression outcomes using calibrated gradient boosting and fairness checks.",
+      "category": "LSBU MSc",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": true,
+      "summary": "Individual MSc project evaluating early academic engagement signals to flag students who benefit most from proactive advising support.",
+      "problem": "Universities typically identify disengagement too late in the term, after missed assessments have already impacted progression.",
+      "methodology": "Built class-balanced XGBoost and Logistic Regression baselines using stratified k-fold validation, Platt probability calibration, and SHAP feature attribution to prevent opaque black-box scoring.",
+      "outcome": "Achieved strong recall on at-risk cohorts while providing interpretable factor summaries advisors can act on responsibly.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "Scikit-Learn",
+        "SHAP",
+        "Pandas"
+      ],
+      "metricLabel": "Validation Focus",
+      "metricValue": "Stratified 10-Fold",
+      "imageUrl": "/src/assets/images/gallery_london_campus_1798005666576.jpg"
+    },
+    {
+      "id": "proj-lsbu-02",
+      "slug": "lsbu-02-sop-nlp-semantic-matcher",
+      "indexLabel": "LSBU 02",
+      "title": "Curriculum & Career Syllabus Semantic Matcher",
+      "subtitle": "Transformer embeddings linking course module descriptions directly to labor-market skill taxonomies.",
+      "category": "NLP & AI",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": true,
+      "summary": "NLP pipeline comparing postgraduate degree module catalogues against real-world data science and engineering role descriptions.",
+      "problem": "Program titles rarely tell students how closely actual coursework aligns with target career competencies.",
+      "methodology": "Applied dense sentence embeddings with cosine similarity aggregation, TF-IDF keyword grounding, and topic clustering to surface module-level skill coverage.",
+      "outcome": "Enabled apples-to-apples comparisons across competing MSc syllabi directly informing Edu Assists advising frameworks.",
+      "stack": [
+        "Python",
+        "Transformers",
+        "Sentence-BERT",
+        "FAISS",
+        "NumPy"
+      ],
+      "metricLabel": "Similarity Method",
+      "metricValue": "Dense Cosine Rank"
+    },
+    {
+      "id": "proj-lsbu-03",
+      "slug": "lsbu-03-time-series-demand-forecasting",
+      "indexLabel": "LSBU 03",
+      "title": "International Mobility Time-Series Forecasting",
+      "subtitle": "Multi-horizon forecasting of seasonal postgraduate application demand using SARIMAX and Prophet.",
+      "category": "LSBU MSc",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Compared classical statistical forecasting models against additive seasonality decomposition for multi-term enrollment planning.",
+      "problem": "Admissions and advising teams experience sharp seasonal bottlenecks ahead of September and January intakes.",
+      "methodology": "Performed ADF stationarity testing, seasonal differencing, ACF/PACF diagnostics, and rolling-origin cross-validation across SARIMAX and Prophet models.",
+      "outcome": "Produced calibrated prediction intervals highlighting peak advising windows months in advance.",
+      "stack": [
+        "Python",
+        "Statsmodels",
+        "Prophet",
+        "Matplotlib",
+        "Pandas"
+      ],
+      "metricLabel": "Evaluation",
+      "metricValue": "Rolling-Origin RMSE"
+    },
+    {
+      "id": "proj-lsbu-04",
+      "slug": "lsbu-04-credit-risk-explainable-ai",
+      "indexLabel": "LSBU 04",
+      "title": "Explainable Credit & Financial Risk Modeling",
+      "subtitle": "Benchmarking interpretable scorecard regression against ensemble classifiers on imbalanced tabular data.",
+      "category": "Analytics",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Evaluated trade-offs between regulatory interpretability and predictive lift using Weight of Evidence binning and SHAP explanations.",
+      "problem": "High-stakes financial decisions demand transparent reasoning alongside strong discriminatory accuracy.",
+      "methodology": "Implemented WOE/IV feature screening, SMOTE sensitivity comparisons, Random Forest, LightGBM, and ROC/PR threshold optimization.",
+      "outcome": "Demonstrated how disciplined feature engineering narrows the accuracy gap between linear scorecards and tree ensembles.",
+      "stack": [
+        "Python",
+        "LightGBM",
+        "SHAP",
+        "SciPy",
+        "Seaborn"
+      ],
+      "metricLabel": "Interpretability",
+      "metricValue": "WOE + SHAP Audit"
+    },
+    {
+      "id": "proj-lsbu-05",
+      "slug": "lsbu-05-sentiment-aspect-nlp",
+      "indexLabel": "LSBU 05",
+      "title": "Aspect-Based Student Review Sentiment Analysis",
+      "subtitle": "Extracting granular feedback on teaching quality, facilities, employability, and campus support.",
+      "category": "NLP & AI",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Moved beyond single document sentiment scores to identify specific institutional themes driving positive and critical student feedback.",
+      "problem": "Star ratings hide the nuanced reasons students thrive or struggle across academic and pastoral services.",
+      "methodology": "Combined rule-assisted aspect segmentation, lexicon baselines, and fine-tuned sequence classification with confusion-matrix error audits.",
+      "outcome": "Structured unstructured qualitative reviews into clear category-level insight profiles.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Hugging Face",
+        "spaCy",
+        "Pandas"
+      ],
+      "metricLabel": "Granularity",
+      "metricValue": "Aspect-Level Polarity"
+    },
+    {
+      "id": "proj-lsbu-06",
+      "slug": "lsbu-06-computer-vision-diagnostics",
+      "indexLabel": "LSBU 06",
+      "title": "Transfer Learning Image Classification Benchmark",
+      "subtitle": "Fine-tuning lightweight convolutional architectures under constrained compute budgets.",
+      "category": "LSBU MSc",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Systematic ablation study comparing ResNet, MobileNet, and data augmentation schedules on multi-class visual recognition tasks.",
+      "problem": "Large vision backbones overfit quickly on smaller academic datasets and impose steep inference latency.",
+      "methodology": "Applied progressive layer unfreezing, cosine annealing learning rates, MixUp/RandAugment pipelines, and Grad-CAM visual saliency inspection.",
+      "outcome": "Identified compact transfer-learning recipes preserving high macro-F1 with faster inference times.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Torchvision",
+        "Grad-CAM",
+        "NumPy"
+      ],
+      "metricLabel": "Saliency Check",
+      "metricValue": "Grad-CAM Verified"
+    },
+    {
+      "id": "proj-lsbu-07",
+      "slug": "lsbu-07-big-data-etl-pipeline",
+      "indexLabel": "LSBU 07",
+      "title": "Distributed Big Data ETL & Analytics Workflow",
+      "subtitle": "Scalable ingestion, schema normalization, and aggregation over multi-million-row event logs.",
+      "category": "Analytics",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Engineered partitioned columnar storage and reproducible batch aggregations using PySpark data frames.",
+      "problem": "Single-machine pandas workflows bottleneck rapidly when joining wide multi-year event histories.",
+      "methodology": "Replaced row-wise loops with vectorized PySpark transformations, Parquet partitioning, broadcast joins, and data-quality assertion gates.",
+      "outcome": "Cut aggregation turnaround significantly while eliminating silent schema drift between source batches.",
+      "stack": [
+        "PySpark",
+        "Python",
+        "Parquet",
+        "SQL",
+        "Data Pipelines"
+      ],
+      "metricLabel": "Storage Format",
+      "metricValue": "Partitioned Parquet"
+    },
+    {
+      "id": "proj-lsbu-08",
+      "slug": "lsbu-08-customer-segmentation-clustering",
+      "indexLabel": "LSBU 08",
+      "title": "Behavioral Cohort Segmentation & Profiling",
+      "subtitle": "Unsupervised clustering using PCA, UMAP, K-Means, and Gaussian Mixture Models.",
+      "category": "LSBU MSc",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Discovered distinct learner and user engagement personas using silhouette analysis and stability checks across random seeds.",
+      "problem": "One-size-fits-all outreach ignores meaningful differences in readiness, pace, and preferred advising channels.",
+      "methodology": "Standardized skewed behavioral metrics via Yeo-Johnson transforms, evaluated cluster cohesion using Davies-Bouldin and silhouette metrics, and validated cluster stability.",
+      "outcome": "Produced clear, actionable cohort summaries supporting tailored communication playbooks.",
+      "stack": [
+        "Python",
+        "Scikit-Learn",
+        "UMAP",
+        "Pandas",
+        "Plotly"
+      ],
+      "metricLabel": "Cluster Check",
+      "metricValue": "Silhouette + Stability"
+    },
+    {
+      "id": "proj-lsbu-09",
+      "slug": "lsbu-09-bayesian-ab-testing",
+      "indexLabel": "LSBU 09",
+      "title": "Bayesian A/B Testing & Decision Framework",
+      "subtitle": "Estimating lift uncertainty and expected loss across advising onboarding variants.",
+      "category": "LSBU MSc",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Replaced fragile binary p-value cutoffs with Beta-Binomial posterior inference and expected-loss stopping rules.",
+      "problem": "Early peeking in frequentist experiments inflates false positives on modest startup sample sizes.",
+      "methodology": "Modeled conversion probabilities with conjugate Beta priors, Monte Carlo posterior sampling, and credible interval reporting.",
+      "outcome": "Delivered decision memos stating exact probability-to-beat and downside risk bounds.",
+      "stack": [
+        "Python",
+        "PyMC / SciPy",
+        "NumPy",
+        "Statistical Modeling"
+      ],
+      "metricLabel": "Inference Mode",
+      "metricValue": "Beta-Binomial Posterior"
+    },
+    {
+      "id": "proj-lsbu-10",
+      "slug": "lsbu-10-anomaly-detection-pipeline",
+      "indexLabel": "LSBU 10",
+      "title": "Unsupervised Anomaly Detection on Operational Streams",
+      "subtitle": "Comparing Isolation Forest, Local Outlier Factor, and reconstruction-error autoencoders.",
+      "category": "LSBU MSc",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Evaluated complementary anomaly detectors for catching irregular records, spikes, and submission errors without heavy labeled logs.",
+      "problem": "Labeled fraud or data-error examples are sparse, making pure supervised training unreliable.",
+      "methodology": "Constructed precision-at-k evaluation sweeps, robust median/IQR scaling, and ensemble voting across distance, tree, and neural detectors.",
+      "outcome": "Reduced noisy false alerts by requiring agreement across independent anomaly signals.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Scikit-Learn",
+        "NumPy",
+        "Pandas"
+      ],
+      "metricLabel": "Detection Mode",
+      "metricValue": "Hybrid Ensemble"
+    },
+    {
+      "id": "proj-lsbu-11",
+      "slug": "lsbu-11-urban-mobility-spatial-analytics",
+      "indexLabel": "LSBU 11",
+      "title": "London Urban Accessibility & Spatial Analytics",
+      "subtitle": "Mapping public transport connectivity, housing corridors, and university commute trade-offs.",
+      "category": "Analytics",
+      "year": "2024",
+      "institution": "London South Bank University",
+      "featured": false,
+      "summary": "Geospatial analysis examining how travel-time accessibility shapes student accommodation choices across London zones.",
+      "problem": "Incoming international students often underestimate transit costs and daily commute times when choosing neighborhoods.",
+      "methodology": "Aggregated transit corridor datasets with spatial indexing, isochrone approximation, and multi-criteria ranking overlays.",
+      "outcome": "Created structured zone-comparison insights directly useful to newly relocated postgraduate students.",
+      "stack": [
+        "Python",
+        "GeoPandas",
+        "Pandas",
+        "Spatial Stats",
+        "Visualization"
+      ],
+      "metricLabel": "Study Area",
+      "metricValue": "Greater London Zones"
+    },
+    {
+      "id": "proj-bsc-math",
+      "slug": "bsc-final-year-mathematics-project",
+      "indexLabel": "BSc Thesis",
+      "title": "Final Year Research Project in Applied Mathematics",
+      "subtitle": "Numerical methods, matrix optimization, and mathematical modeling completed during BSc CSE.",
+      "category": "BSc Mathematics",
+      "year": "2022",
+      "institution": "National University, Bangladesh",
+      "featured": true,
+      "summary": "Undergraduate capstone exploring analytical and numerical solution techniques for optimization and differential modeling problems.",
+      "problem": "Closed-form symbolic solutions often become intractable in real-world constrained systems, requiring stable iterative approximations.",
+      "methodology": "Derived theoretical convergence conditions alongside structured numerical experiments comparing step-size stability, matrix conditioning, and residual error decay.",
+      "outcome": "Built the mathematical foundation that later powered my MSc work in Advanced Data Science and ML ranking algorithms at LSBU.",
+      "stack": [
+        "Applied Mathematics",
+        "Linear Algebra",
+        "Optimization",
+        "Numerical Analysis",
+        "LaTeX"
+      ],
+      "metricLabel": "Discipline",
+      "metricValue": "BSc Final Thesis",
+      "imageUrl": "/src/assets/images/gallery_math_research_1798005689074.jpg"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "slug": "why-student-advising-needs-transparent-ml",
+      "title": "Why Student Advising Needs Transparent Machine Learning, Not Black Boxes",
+      "excerpt": "Choosing a degree or country is one of the highest-stakes decisions a young person makes. Any algorithm assisting that choice owes students clarity on why a program fits.",
+      "category": "Edu Assists",
+      "publishedAt": "November 2026",
+      "readTime": "6 min read",
+      "featured": true,
+      "paragraphs": [
+        "When I started speaking with students across Bangladesh and the UK about postgraduate admissions, a clear pattern kept appearing. Most students were not short of information—university directories list thousands of courses. They were short of structured judgment connecting their actual strengths, financial comfort, and long-term career targets.",
+        "At Edu Assists, our philosophy starts from interpretability. A student deserves to know whether a program rose to the top because of strong subject alignment, realistic entry requirements, tuition fit, or career outcomes—not because an opaque model silently boosted it.",
+        "That conviction comes straight out of my MSc work at London South Bank University, where tools like SHAP attribution and calibrated probability curves taught me that trust is built when users can inspect the weights behind a recommendation and push back when their priorities shift."
+      ],
+      "keyTakeaway": "Great advising technology augments human counselors with auditable, adjustable ranking criteria rather than opaque answers."
+    },
+    {
+      "id": "post-2",
+      "slug": "lessons-from-11-lsbu-msc-projects",
+      "title": "Lessons From Shipping 11 Individual Data Science Projects at LSBU",
+      "excerpt": "Moving from textbook exercises to eleven self-directed MSc projects teaches habits no single lecture can cover: clean baselines, error analysis, and honest scoping.",
+      "category": "Data Science",
+      "publishedAt": "October 2026",
+      "readTime": "7 min read",
+      "featured": true,
+      "paragraphs": [
+        "Completing eleven individual projects during my MSc in Advanced Data Science at London South Bank University forced me to move quickly across domains—from NLP semantic matching and PySpark ETL workflows to Bayesian A/B testing and London spatial analytics.",
+        "The single highest-leverage lesson was resisting the temptation to jump straight to complex architectures. Every reliable result started with clean exploratory diagnostics, a simple baseline model, and careful attention to leakage and class imbalance.",
+        "Just as importantly, writing concise analytical summaries after each project trained me to translate statistical findings into concrete decisions that non-technical stakeholders—like students and educators—can immediately act upon."
+      ],
+      "keyTakeaway": "Rigorous baselines, leak-free validation, and clear communication outperform flashy model complexity almost every time."
+    },
+    {
+      "id": "post-3",
+      "slug": "from-bsc-mathematics-to-machine-learning",
+      "title": "From My BSc Mathematics Thesis to Applied Machine Learning",
+      "excerpt": "How studying numerical optimization and linear algebra during my CSE degree in Bangladesh shaped the way I debug models today.",
+      "category": "Mathematics",
+      "publishedAt": "September 2026",
+      "readTime": "5 min read",
+      "featured": false,
+      "paragraphs": [
+        "During my BSc in Computer Science and Engineering at National University, Bangladesh, choosing a final year research project in mathematics felt unconventional compared to building a routine web CRUD app. Looking back, it was one of the best decisions I made.",
+        "Working through convergence proofs, matrix conditioning, and iterative optimization gave me an intuitive mental model for why neural networks diverge, why regularization works, and why poorly scaled features quietly degrade solver accuracy.",
+        "Frameworks evolve every year, but linear algebra, probability, and calculus remain durable leverage for every engineer building AI products."
+      ],
+      "keyTakeaway": "Deep mathematical intuition makes modern ML libraries dramatically easier to reason about, debug, and customize."
+    },
+    {
+      "id": "post-4",
+      "slug": "designing-student-onboarding-for-clarity",
+      "title": "Designing Calm Academic Onboarding for First-Generation Applicants",
+      "excerpt": "Why reducing form friction and spelling out visa, tuition, and academic milestones lowers anxiety for international students.",
+      "category": "Product",
+      "publishedAt": "August 2026",
+      "readTime": "4 min read",
+      "featured": false,
+      "paragraphs": [
+        "Many talented applicants abandon strong university options simply because the discovery process feels overwhelming and jargon-heavy.",
+        "When structuring advising flows for Edu Assists, we organize decisions step by step: first understand academic background and subject curiosity, then establish realistic financial and language parameters, and only then shortlist institutions.",
+        "Calm visual hierarchy and plain-English explanations turn a stressful research marathon into a series of confident, manageable steps."
+      ],
+      "keyTakeaway": "Good EdTech UX removes ambiguity at every step so students focus on readiness instead of paperwork panic."
+    },
+    {
+      "id": "post-5",
+      "slug": "bridging-london-and-dhaka-talent",
+      "title": "Building Between London Academic Hubs and Dhaka Student Communities",
+      "excerpt": "Reflections on working across two ecosystems with very different constraints, ambitions, and strengths.",
+      "category": "Entrepreneurship",
+      "publishedAt": "July 2026",
+      "readTime": "5 min read",
+      "featured": false,
+      "paragraphs": [
+        "Working between London and Dhaka sharpens perspective quickly. London concentrates global research networks, diverse postgraduate cohorts, and industry proximity; Dhaka brings extraordinary energy, mathematical curiosity, and resilient engineering talent.",
+        "Bridging those worlds means staying grounded in students’ real realities—currency exchange pressures, scholarship timelines, and the leap of studying far from home—while keeping advising standards aligned with top UK institutions."
+      ],
+      "keyTakeaway": "Cross-border founders succeed when they translate trust, standards, and context honestly in both directions."
+    },
+    {
+      "id": "post-6",
+      "slug": "building-fullstack-portfolio-architecture",
+      "title": "Architecting a Dynamic Founder Website Built to Evolve",
+      "excerpt": "Notes on structuring projects, essays, live updates, gallery media, and contact workflows cleanly behind a maintainable REST API.",
+      "category": "Engineering",
+      "publishedAt": "June 2026",
+      "readTime": "4 min read",
+      "featured": false,
+      "paragraphs": [
+        "Static brochure websites age fast for founders and researchers who ship new projects, talks, and writing every quarter.",
+        "By separating structured content behind authenticated API endpoints—with full project indexing, blog publishing, live update logs, gallery management, and email-notified contact routing—this site operates as a living workspace rather than a frozen PDF."
+      ],
+      "keyTakeaway": "A founder’s personal site should be as straightforward to update with fresh work as a notebook."
+    }
+  ],
+  "updates": [
+    {
+      "id": "upd-1",
+      "date": "December 2026",
+      "title": "Refining the Edu Assists Multi-Factor Matching Engine",
+      "area": "Edu Assists",
+      "location": "London, UK",
+      "detail": "Iterating on explainable scoring weights connecting academic GPA, IELTS bands, career clusters, and scholarship suitability for upcoming cohorts."
+    },
+    {
+      "id": "upd-2",
+      "date": "November 2026",
+      "title": "Launched Dynamic Founder Website & Project Archive",
+      "area": "Personal",
+      "location": "London & Remote",
+      "detail": "Consolidated all 11 individual LSBU MSc Advanced Data Science projects, my BSc Mathematics thesis, journal essays, and gallery into a single responsive platform."
+    },
+    {
+      "id": "upd-3",
+      "date": "October 2026",
+      "title": "Postgraduate Career Transition Mentoring Sessions",
+      "area": "Community",
+      "location": "Dhaka & Online",
+      "detail": "Hosted small-group guidance sessions helping CSE and STEM graduates prepare strong postgraduate applications and data science project portfolios."
+    },
+    {
+      "id": "upd-4",
+      "date": "September 2026",
+      "title": "Research Note: Explainable AI in High-Stakes Advising",
+      "area": "Research",
+      "location": "London, UK",
+      "detail": "Documenting evaluation rubrics for fairness, probability calibration, and human-in-the-loop review in student recommendation systems."
+    },
+    {
+      "id": "upd-5",
+      "date": "August 2026",
+      "title": "Speaking on Applied Data Science & Entrepreneurship",
+      "area": "Speaking",
+      "location": "London, UK",
+      "detail": "Shared lessons on moving from postgraduate coursework projects to solving practical international education workflows at Edu Assists."
+    },
+    {
+      "id": "upd-6",
+      "date": "June 2026",
+      "title": "Expanding University Pathway Knowledge Base",
+      "area": "Edu Assists",
+      "location": "London & Global",
+      "detail": "Structuring curriculum-level skill tags so applicants can compare actual course modules rather than relying on degree titles alone."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "London Portrait Study",
+      "caption": "Natural daylight portrait captured overlooking the London skyline near Southwark.",
+      "location": "London, United Kingdom",
+      "year": "2026",
+      "cameraNote": "35mm · Natural Window Light",
+      "imageUrl": "/src/assets/images/hero_founder_portrait_1798005671043.jpg",
+      "aspect": "portrait"
+    },
+    {
+      "id": "gal-2",
+      "title": "Southwark Campus Morning",
+      "caption": "Quiet morning courtyard light across contemporary brick and glass university architecture in London.",
+      "location": "Southwark, London",
+      "year": "2024",
+      "cameraNote": "28mm · Architectural Study",
+      "imageUrl": "/src/assets/images/gallery_london_campus_1798005666576.jpg",
+      "aspect": "landscape"
+    },
+    {
+      "id": "gal-3",
+      "title": "Edu Assists London Desk",
+      "caption": "Strategy notes and morning planning sessions shaping student advising workflows overlooking the city.",
+      "location": "Central London",
+      "year": "2026",
+      "cameraNote": "35mm · Documentary",
+      "imageUrl": "/src/assets/images/gallery_edu_workspace_1798005666108.jpg",
+      "aspect": "wide"
+    },
+    {
+      "id": "gal-4",
+      "title": "Applied Mathematics Notebook",
+      "caption": "Working notes on probability matrices, calculus proofs, and tangent geometry from my research foundation.",
+      "location": "Study Desk",
+      "year": "2022",
+      "cameraNote": "50mm · Overhead Archive",
+      "imageUrl": "/src/assets/images/gallery_math_research_1798005689074.jpg",
+      "aspect": "landscape"
+    },
+    {
+      "id": "gal-5",
+      "title": "Networks & Connectivity Talk",
+      "caption": "Presenting graph-based program and career connectivity concepts during a London seminar session.",
+      "location": "London Auditorium",
+      "year": "2025",
+      "cameraNote": "50mm · Stage Documentary",
+      "imageUrl": "/src/assets/images/gallery_conference_talk_1798005727498.jpg",
+      "aspect": "landscape"
+    },
+    {
+      "id": "gal-6",
+      "title": "Academic Roots in Dhaka",
+      "caption": "Golden-hour light through historic university brick arches and rain trees in Dhaka, Bangladesh.",
+      "location": "Dhaka, Bangladesh",
+      "year": "2023",
+      "cameraNote": "35mm · Editorial Film",
+      "imageUrl": "/src/assets/images/gallery_dhaka_heritage_1798005689465.jpg",
+      "aspect": "landscape"
+    }
+  ]
+}
